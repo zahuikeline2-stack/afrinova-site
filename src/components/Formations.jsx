@@ -24,7 +24,7 @@ export default function Formations({ t, langue }) {
           <Apparait key={f.id} delai={(i % 3) * 120}>
           <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
             <div className="overflow-hidden">
-            <img src={f.img} alt="" className="aspect-square w-full object-cover object-top transition-transform duration-700 group-hover:scale-110" />
+            <img src={f.img} alt="" className="aspect-[4/3] w-full object-cover object-[50%_20%] transition-transform duration-700 group-hover:scale-110" />
             </div>
             <div className="flex flex-1 flex-col items-start justify-between gap-2 p-3 md:p-4">
               <h3 className="text-sm leading-snug break-words hyphens-auto md:text-base text-[#0B2E5C]">{f[langue].nom}</h3>

@@ -10,7 +10,7 @@ export default function FormationDetail({ t, langue }) {
   return (
     <section className="bg-[#EEF6F7] px-[5%] py-6 md:py-12">
       <article className="mx-auto flex max-w-4xl flex-wrap overflow-hidden rounded-2xl bg-white">
-        <img src={f.img} alt="" className="h-52 w-full min-w-0 flex-[1_1_260px] object-cover object-top md:h-auto md:max-w-[340px]" />
+        <img src={f.img} alt="" className="h-44 w-full min-w-0 flex-[1_1_260px] self-start object-cover object-[50%_20%] md:h-64 md:max-w-[340px]" />
         <div className="flex flex-[1_1_300px] flex-col items-start gap-3 p-4 md:p-6">
           <Link to="/formations" className="rounded-full border border-[#9FBFC5] px-3.5 py-1.5 text-sm font-medium text-[#0B2E5C]">{t.back}</Link>
           <h1 className="text-xl leading-tight md:text-2xl text-[#0B2E5C]">{nom}</h1>

@@ -8,7 +8,7 @@ export default function Entreprises({ t }) {
         <p>{t.entP}</p>
         <a href={lienWhatsApp(t.msgDevis)} target="_blank" rel="noreferrer" className="rounded-full bg-[#0B2E5C] px-5 py-2.5 text-sm font-semibold text-white">{t.entB}</a>
       </div>
-      <img src="/images/classe.jpg" alt="" className="h-44 w-full min-w-0 flex-[1_1_300px] rounded-2xl object-cover md:h-72" />
+      <img src="/images/classe.jpg" alt="" className="h-36 w-full min-w-0 flex-[1_1_300px] rounded-2xl object-cover md:h-60" />
     </section>
   )
 }
