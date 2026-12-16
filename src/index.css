@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+body { font-family: Inter, sans-serif; color: #10233F; line-height: 1.6; }
+h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+
+.apparait { opacity: 0; translate: 0 36px; transition: opacity .7s ease, translate .7s ease; }
+.apparait.visible { opacity: 1; translate: 0 0; }
+
+.entre { animation: entre .8s ease both; }
+@keyframes entre { from { opacity: 0; translate: 0 28px; } to { opacity: 1; translate: 0 0; } }
+
+.flotte { animation: flotte 6s ease-in-out infinite; }
+@keyframes flotte { 50% { translate: 0 -14px; } }
+
+.defile { animation: defile 32s linear infinite; }
+@keyframes defile { to { transform: translateX(-50%); } }
+
+.logo-trait { stroke-dasharray: 1; animation: trace 1.4s .2s ease both; }
+@keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .apparait { opacity: 1; translate: 0 0; transition: none; }
+  .entre, .flotte, .defile, .logo-trait { animation: none; }
+}
