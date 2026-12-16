@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 import { formations } from '../data/formations'
 import { lienWhatsApp } from '../config'
 
-const champ = 'h-12 rounded-xl border border-[#9FBFC5] bg-white px-4 font-normal'
+const champ = 'h-11 rounded-xl border border-[#9FBFC5] bg-white px-4 font-normal'
 
 export default function Inscription({ t, langue }) {
   const [params] = useSearchParams()
@@ -25,9 +25,9 @@ export default function Inscription({ t, langue }) {
   }
 
   return (
-    <section className="bg-[#EEF6F7] px-[5%] py-16">
-      <form onSubmit={envoyer} className="mx-auto flex max-w-xl flex-col gap-5 rounded-3xl bg-white p-8 font-medium">
-        <h1 className="text-3xl text-[#0B2E5C]">{t.formTitre}</h1>
+    <section className="bg-[#EEF6F7] px-[5%] py-6 md:py-12">
+      <form onSubmit={envoyer} className="mx-auto flex max-w-xl flex-col gap-3 rounded-2xl bg-white p-4 md:p-6 font-medium">
+        <h1 className="text-xl text-[#0B2E5C] md:text-2xl">{t.formTitre}</h1>
         <label className="flex flex-col gap-1.5">{t.fNom} *<input className={champ} name="nom" required value={form.nom} onChange={changer} /></label>
         <label className="flex flex-col gap-1.5">{t.fTel} *<input className={champ} name="tel" type="tel" required value={form.tel} onChange={changer} /></label>
         <label className="flex flex-col gap-1.5">Email<input className={champ} name="email" type="email" value={form.email} onChange={changer} /></label>
@@ -37,8 +37,8 @@ export default function Inscription({ t, langue }) {
             {formations.map((f) => <option key={f.id} value={f.id}>{f[langue].nom}</option>)}
           </select>
         </label>
-        <label className="flex flex-col gap-1.5">{t.fMessage}<textarea className={`${champ} h-28 py-3`} name="message" value={form.message} onChange={changer} /></label>
-        <button className="cursor-pointer rounded-full bg-[#0E7A3E] px-6 py-3.5 font-semibold text-white">{t.fEnvoyer}</button>
+        <label className="flex flex-col gap-1.5">{t.fMessage}<textarea className={`${champ} h-24 py-3`} name="message" value={form.message} onChange={changer} /></label>
+        <button className="cursor-pointer rounded-full bg-[#0E7A3E] px-6 py-3 font-semibold text-white">{t.fEnvoyer}</button>
         <p className="text-sm font-normal text-[#4A6072]">{t.fNote}</p>
       </form>
     </section>

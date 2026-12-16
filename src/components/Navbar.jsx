@@ -16,12 +16,12 @@ export default function Navbar({ t, langue, setLangue }) {
   return (
     <header className="sticky top-0 z-40 bg-white shadow-sm">
       {/* Barre du haut : hauteur fixe, pour que rien ne bouge entre FR et EN */}
-      <div className="flex h-10 items-center justify-between gap-3 bg-[#0A1E3A] px-[4%] text-xs text-[#C9D6E8]">
+      <div className="flex h-9 items-center justify-between gap-3 bg-[#0A1E3A] px-[4%] text-xs text-[#C9D6E8]">
         <span className="truncate">{t.lieu}</span>
         <div className="flex shrink-0 rounded-full bg-white/10 p-0.5">
           {['fr', 'en'].map((code) => (
             <button key={code} onClick={() => setLangue(code)} aria-pressed={langue === code}
-              className={`h-8 w-11 cursor-pointer rounded-full font-semibold uppercase transition-colors ${
+              className={`h-7 w-10 cursor-pointer rounded-full font-semibold uppercase transition-colors ${
                 langue === code ? 'bg-[#F0C14B] text-[#0A1E3A]' : 'text-white'}`}>
               {code}
             </button>
@@ -29,7 +29,7 @@ export default function Navbar({ t, langue, setLangue }) {
         </div>
       </div>
 
-      <div className="flex h-20 items-center justify-between gap-4 px-[4%]">
+      <div className="flex h-16 items-center justify-between gap-4 px-[4%]">
         <Link to="/" onClick={fermer} aria-label="AFRINOVA Digital Institute"><Logo /></Link>
         <nav className="hidden items-center gap-5 text-sm font-medium whitespace-nowrap text-[#0B2E5C] min-[1200px]:flex">
           {liens.map((l) => (
@@ -51,7 +51,7 @@ export default function Navbar({ t, langue, setLangue }) {
       {ouvert && (
         <nav className="flex flex-col gap-1 border-t border-[#D5E3EA] bg-white px-[4%] py-3 font-medium text-[#0B2E5C] min-[1200px]:hidden">
           {liens.map((l) => (
-            <NavLink key={l.vers} to={l.vers} onClick={fermer} className="py-3">{l.nom}</NavLink>
+            <NavLink key={l.vers} to={l.vers} onClick={fermer} className="py-2">{l.nom}</NavLink>
           ))}
           <Link to="/inscription" onClick={fermer} className="rounded-full bg-[#F0C14B] py-3 text-center font-semibold text-[#0A1E3A]">{t.inscription}</Link>
         </nav>

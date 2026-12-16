@@ -10,25 +10,25 @@ export default function Formations({ t, langue }) {
   const visibles = formations.filter((f) => simplifier(f[langue].nom).includes(simplifier(recherche)))
 
   return (
-    <section className="flex flex-col gap-8 bg-[#EEF6F7] px-[5%] py-20">
+    <section className="flex flex-col gap-5 bg-[#EEF6F7] px-[5%] py-10 md:py-14">
       <div className="flex flex-wrap items-end justify-between gap-5">
-        <h2 className="text-4xl text-[#0B2E5C]">{t.areas}</h2>
-        <label className="flex flex-[0_1_320px] flex-col gap-1.5 font-medium">
+        <h2 className="text-2xl md:text-3xl text-[#0B2E5C]">{t.areas}</h2>
+        <label className="flex flex-[1_1_220px] md:flex-[0_1_280px] flex-col gap-1.5 font-medium">
           {t.searchL}
           <input type="search" value={recherche} placeholder={t.ph} onChange={(e) => setRecherche(e.target.value)}
-            className="h-12 rounded-full border border-[#9FBFC5] bg-white px-4" />
+            className="h-10 rounded-full border border-[#9FBFC5] bg-white px-4" />
         </label>
       </div>
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mx-auto grid w-full max-w-5xl grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
         {visibles.map((f, i) => (
           <Apparait key={f.id} delai={(i % 3) * 120}>
-          <article className="group h-full overflow-hidden rounded-2xl bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+          <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
             <div className="overflow-hidden">
-            <img src={f.img} alt="" className="aspect-[5/6] w-full object-cover object-top transition-transform duration-700 group-hover:scale-110" />
+            <img src={f.img} alt="" className="aspect-square w-full object-cover object-top transition-transform duration-700 group-hover:scale-110" />
             </div>
-            <div className="flex flex-col items-start gap-2 p-5">
-              <h3 className="text-xl leading-snug text-[#0B2E5C]">{f[langue].nom}</h3>
-              <Link to={`/formations/${f.id}`} className="rounded-full bg-[#0B2E5C] px-5 py-2.5 font-semibold text-white">{t.more}</Link>
+            <div className="flex flex-1 flex-col items-start justify-between gap-2 p-3 md:p-4">
+              <h3 className="text-sm leading-snug break-words hyphens-auto md:text-base text-[#0B2E5C]">{f[langue].nom}</h3>
+              <Link to={`/formations/${f.id}`} className="rounded-full bg-[#0B2E5C] px-3.5 py-1.5 text-xs font-semibold md:text-sm text-white">{t.more}</Link>
             </div>
           </article>
           </Apparait>
