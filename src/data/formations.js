@@ -2,7 +2,7 @@
 export const formations = [
   {
     "id": 0,
-    "img": "/images/transformation.jpg",
+    "img": "/images/f-transformation.svg",
     "fr": {
       "nom": "Transformation digitale",
       "desc": "Comprendre et piloter le passage au numérique dans une organisation."
@@ -14,7 +14,7 @@ export const formations = [
   },
   {
     "id": 1,
-    "img": "/images/fintech.jpg",
+    "img": "/images/f-fintech.svg",
     "fr": {
       "nom": "FinTech et paiements digitaux",
       "desc": "Découvrir les services financiers numériques : mobile money, paiements en ligne, nouveaux modèles."
@@ -26,7 +26,7 @@ export const formations = [
   },
   {
     "id": 2,
-    "img": "/images/ia.jpg",
+    "img": "/images/f-ia.svg",
     "fr": {
       "nom": "Intelligence artificielle (IA)",
       "desc": "Apprendre à utiliser l’IA de façon concrète dans son travail et ses projets."
@@ -38,7 +38,7 @@ export const formations = [
   },
   {
     "id": 3,
-    "img": "/images/infrastructure.jpg",
+    "img": "/images/f-infrastructure.svg",
     "fr": {
       "nom": "Infrastructure publique numérique",
       "desc": "Comprendre l’identité numérique, les paiements et l’échange de données au service des citoyens."
@@ -50,7 +50,7 @@ export const formations = [
   },
   {
     "id": 4,
-    "img": "/images/leadership.jpg",
+    "img": "/images/f-leadership.svg",
     "fr": {
       "nom": "Leadership et entrepreneuriat digital",
       "desc": "Développer les compétences pour diriger une équipe ou lancer une activité numérique."
@@ -62,7 +62,7 @@ export const formations = [
   },
   {
     "id": 5,
-    "img": "/images/conformite.jpg",
+    "img": "/images/f-conformite.svg",
     "fr": {
       "nom": "Conformité et gestion des risques",
       "desc": "Maîtriser les règles, les contrôles et la gestion des risques liés aux activités numériques."

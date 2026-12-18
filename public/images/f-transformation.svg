@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1E3A"/><stop offset="1" stop-color="#0B4A5C"/></linearGradient>
+<pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3ED0D0" opacity=".25"/></pattern></defs>
+<rect width="600" height="300" fill="url(#g)"/><rect width="600" height="300" fill="url(#p)"/>
+<rect x="215" y="80" width="170" height="115" rx="10" fill="#0F2D52" stroke="#3ED0D0" stroke-width="4"/>
+<rect x="240" y="150" width="20" height="30" fill="#3ED0D0"/><rect x="275" y="130" width="20" height="50" fill="#F0C14B"/><rect x="310" y="110" width="20" height="70" fill="#3ED0D0"/><rect x="345" y="95" width="20" height="85" fill="#F0C14B"/>
+<rect x="285" y="195" width="30" height="18" fill="#3ED0D0"/><rect x="260" y="213" width="80" height="8" rx="4" fill="#3ED0D0"/>
+<circle cx="140" cy="120" r="24" fill="none" stroke="#F0C14B" stroke-width="9" stroke-dasharray="9 7.4"/><circle cx="140" cy="120" r="18" fill="#0A1E3A" stroke="#F0C14B" stroke-width="4"/><circle cx="140" cy="120" r="5" fill="#F0C14B"/><circle cx="95" cy="190" r="16" fill="none" stroke="#3ED0D0" stroke-width="9" stroke-dasharray="9 7.4"/><circle cx="95" cy="190" r="10" fill="#0A1E3A" stroke="#3ED0D0" stroke-width="4"/><circle cx="95" cy="190" r="5" fill="#3ED0D0"/>
+<path d="M430 120h60m-14-14 14 14-14 14" fill="none" stroke="#F0C14B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="505" y="95" width="48" height="48" rx="8" fill="none" stroke="#3ED0D0" stroke-width="5"/><path d="M517 120l9 9 17-20" fill="none" stroke="#F0C14B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
